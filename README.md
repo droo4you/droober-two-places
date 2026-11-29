@@ -5,7 +5,15 @@ Two worlds, 20 levels: **Purple Dusk** (the basics) and **Shroomwood** (goo, win
 A 2D pixel puzzle-platformer. Droober does the heavy lifting; RC, his goo companion, roams free.
 You swap between them to be in two places at once.
 
-## Play
+[Play Two Places](https://droober-two-places.vercel.app/) · [Portfolio](https://droober.me/) · [CI runs](https://github.com/droo4you/droober-two-places/actions/workflows/ci.yml)
+
+## My role and the design
+
+I direct the characters, gameplay and playtest revisions, working with AI coding agents on implementation. The puzzle is deciding where each character should be: RC can scout and pass through grates, but some jumps need him back with Droober.
+
+The simulation is separate from rendering. A scripted solver plays all 20 levels, giving level edits a concrete check: the route still has to work. These checks cover solvability and rules, while human playtesting covers clarity, pacing and feel. The standalone game and its versioned Token Arcade adaptation are separate releases.
+
+## Run locally
 
 ```
 node serve.mjs        # http://localhost:5177/
